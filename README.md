@@ -1,6 +1,6 @@
 # # Love Calculator
 
-Docker Hub: https://hub.docker.com/r/yourusername/love-calculator
+Docker Hub: https://hub.docker.com/repositories/ayomiposi001
 
 ## What the application does
 A simple web app built with Python and Flask. You enter two names and it gives a random love score. Results are saved in a Redis database, and the latest 10 are shown.
@@ -25,4 +25,8 @@ Docker Compose creates a default network for both containers. The web app reache
 - Check status: `docker compose ps`
 - Stop: `docker compose down`
 
-##screenshot 
+##screenshot <img width="1366" height="768" alt="Container running" src="https://github.com/user-attachments/assets/07f03f9b-3ea8-4621-ad44-03e8acd26dbd" />
+
+<img width="1366" height="768" alt="compose yaml" src="https://github.com/user-attachments/assets/707b3d6b-aa41-4f90-9eaf-bec8bce68bd9" />
+
+
